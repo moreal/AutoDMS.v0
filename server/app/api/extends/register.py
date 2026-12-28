@@ -3,7 +3,7 @@ from flask import render_template, redirect
 from flask_restful import Api, Resource
 
 
-api = Api(Blueprint(__name__, __name__, url_prefix='/api/extend'))
+api = Api(Blueprint(__name__.replace(".", "_"), __name__, url_prefix='/api/extend'))
 
 
 @api.resource('/register')
